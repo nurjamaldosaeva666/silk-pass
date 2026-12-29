@@ -1,0 +1,898 @@
+[
+ {
+  "id": "tashkent-ming-urik",
+  "slug": "ming-urik",
+  "region": "tashkent",
+  "category": "ancient-settlement",
+  "name": {
+   "uz": "Ming Urik qadimiy manzilgohi",
+   "en": "Ming Urik ancient settlement",
+   "ru": "Древнее городище Минг-Урик"
+  },
+  "summary": {
+   "uz": "Ming Urik — Toshkent markazidagi qadimiy manzilgoh; rasmiy turizm manbasida tarixiy Choch o‘lkasi bilan bog‘lanadi. Sanasi va vazifasi arxeologik tadqiqotlar bilan qo‘shimcha tekshirilishi kerak.",
+   "en": "Ming Urik is an ancient settlement in central Tashkent that official tourism material links to the historical region of Chach. Its dating and function still need checking against archaeological research.",
+   "ru": "Минг-Урик — древнее городище в центре Ташкента, которое официальный туристический источник связывает с исторической областью Чач. Датировку и назначение ещё нужно сверить с археологическими исследованиями."
+  },
+  "dates": {
+   "uz": "Rasmiy turizm manbasiga ko‘ra, milodiy I asr boshlari.",
+   "en": "Early 1st century CE, according to an official tourism source.",
+   "ru": "Начало I века н. э. — по данным официального туристического источника."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "not-verified",
+  "inDanger": false,
+  "singleSource": true,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "ming_urik",
+    "title": "Ancient settlement of Ming Urik",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/ancient-settlement-of-ming-urik/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "tashkent-kukeldash",
+  "slug": "kukeldash-madrasah",
+  "region": "tashkent",
+  "category": "madrasa",
+  "name": {
+   "uz": "Ko‘kaldosh madrasasi",
+   "en": "Kukeldash Madrasah",
+   "ru": "Медресе Кукельдаш"
+  },
+  "summary": {
+   "uz": "Ko‘kaldosh madrasasi — Toshkent eski shahridagi me’moriy yodgorliklardan biri. Keyingi asrlarda u ta’mirlangan va qayta qurilgan.",
+   "en": "Kukeldash Madrasah is one of the architectural monuments of Tashkent’s old city. It was repaired and rebuilt in later centuries.",
+   "ru": "Медресе Кукельдаш — один из архитектурных памятников старого города Ташкента. В последующие века его ремонтировали и перестраивали."
+  },
+  "dates": {
+   "uz": "Taxminan 1570-yil (Toshkent shahar ma’muriyati ma’lumoti).",
+   "en": "About 1570 (Tashkent city administration).",
+   "ru": "Около 1570 года (по данным администрации Ташкента)."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "not-verified",
+  "inDanger": false,
+  "singleSource": true,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "kukeldash_admin",
+    "title": "Kukeldash",
+    "publisherOrAuthor": "Tashkent City Administration",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://tashkent.uz/en/city/interesting-places/9",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "kukeldash_travel",
+    "title": "Kukeldash Madrasah",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/kukeldash-madrasah/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "tashkent-hazrati-imam",
+  "slug": "hazrati-imam",
+  "region": "tashkent",
+  "category": "religious-site",
+  "name": {
+   "uz": "Hazrati Imom (Hastimom) majmuasi",
+   "en": "Hazrati Imam (Hastimom) complex",
+   "ru": "Комплекс Хазрати Имам (Хастимом)"
+  },
+  "summary": {
+   "uz": "Hazrati Imom majmuasi Kaffol Shoshiy maqbarasi bilan bog‘liq ziyorat hududida shakllangan. U bir necha binodan iborat, shuning uchun yagona qurilish sanasiga ega emas.",
+   "en": "The Hazrati Imam complex grew around a place of pilgrimage associated with the mausoleum of Kaffal Shashi. It consists of several buildings and has no single construction date.",
+   "ru": "Комплекс Хазрати Имам сформировался вокруг места паломничества, связанного с мавзолеем Каффаля Шаши. Он состоит из нескольких построек и не имеет единой даты строительства."
+  },
+  "dates": {
+   "uz": "Asosiy tarixiy bosqichlar XVI asr va undan keyingi davrlar.",
+   "en": "Main historical phases from the 16th century onwards.",
+   "ru": "Основные исторические этапы — с XVI века."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "not-verified",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "hazrati_iias",
+    "title": "The Khazrat Imam Complex: historical background and architectural references",
+    "publisherOrAuthor": "International Institute for Asian Studies",
+    "sourceClass": "C-secondary",
+    "url": "https://www.iias.asia/sites/iias/files/theNewsletter/2019-06/IIAS_NL66_FULL.pdf#page=48",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "hazrati_travel",
+    "title": "Tourist route through the main ziyarat objects of Tashkent",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/tourist-route-through-the-main-zierat-objects-of-tashkent/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "samarkand-afrasiab",
+  "slug": "afrasiab",
+  "region": "samarkand",
+  "category": "archaeological-site",
+  "name": {
+   "uz": "Afrosiyob — qadimiy Samarqand",
+   "en": "Afrasiab — ancient Samarkand",
+   "ru": "Афрасиаб — древний Самарканд"
+  },
+  "summary": {
+   "uz": "UNESCO Afrosiyobni qadimiy Samarqandning arxeologik hududi sifatida ko‘rsatadi. Qazishmalarda qal’a, mudofaa inshootlari, hukmdor saroyi hamda turar joy va hunarmandchilik hududlari aniqlangan.",
+   "en": "UNESCO presents Afrasiab as the archaeological area of ancient Samarkand. Excavations have revealed a citadel, fortifications, a ruler’s palace and residential and craft quarters.",
+   "ru": "ЮНЕСКО представляет Афрасиаб как археологическую зону древнего Самарканда. Раскопки выявили цитадель, укрепления, дворец правителя, жилые и ремесленные кварталы."
+  },
+  "dates": {
+   "uz": "Miloddan avvalgi VII asrga borib taqaladi (UNESCO tavsifi).",
+   "en": "Dates back to the 7th century BCE (UNESCO description).",
+   "ru": "Восходит к VII веку до н. э. (по описанию ЮНЕСКО)."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_samarkand",
+    "title": "UNESCO — Samarkand: Crossroad of Cultures",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/603/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "samarkand_geo",
+    "title": "Dating the Irrigation System of the Samarkand Oasis: A Geoarchaeological Study",
+    "publisherOrAuthor": "Radiocarbon / Cambridge University Press",
+    "sourceClass": "A2-peer-reviewed",
+    "url": "https://www.cambridge.org/core/journals/radiocarbon/article/dating-the-irrigation-system-of-the-samarkand-oasis-a-geoarchaeological-study/071B9909382B4666D167D9D97898FA42",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "samarkand-registan",
+  "slug": "registan",
+  "region": "samarkand",
+  "category": "historic-city",
+  "name": {
+   "uz": "Registon me’moriy ansambli",
+   "en": "Registan ensemble",
+   "ru": "Ансамбль Регистан"
+  },
+  "summary": {
+   "uz": "Registon bir vaqtda qurilgan yagona bino emas, balki bir necha asr davomida shakllangan maydon va me’moriy ansambldir.",
+   "en": "The Registan is not a single building raised at one time but a square and architectural ensemble that took shape over several centuries.",
+   "ru": "Регистан — не одно здание, построенное в одно время, а площадь и архитектурный ансамбль, складывавшийся несколько веков."
+  },
+  "dates": {
+   "uz": "Ulug‘bek madrasasi 1417–1420; Sherdor 1619–1636; Tillakori 1646/47–1659/60.",
+   "en": "Ulugh Beg Madrasah 1417–1420; Sher-Dor 1619–1636; Tilla-Kari 1646/47–1659/60.",
+   "ru": "Медресе Улугбека 1417–1420; Шердор 1619–1636; Тилля-Кари 1646/47–1659/60."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_samarkand",
+    "title": "UNESCO — Samarkand: Crossroad of Cultures",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/603/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "registan_inventory",
+    "title": "Samarkand region monument inventory",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://app.uzbekistan.travel/uz/o/samarqand-viloyati/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "ulugbek_madrasa",
+    "title": "The Ulughbek Madrasah",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/the-ulughbek-madrasah/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "sherdor",
+    "title": "Sherdor Madrasah",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/sher-dor-madrassah/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "samarkand-bibi-khanym",
+  "slug": "bibi-khanym-mosque",
+  "region": "samarkand",
+  "category": "mosque",
+  "name": {
+   "uz": "Bibixonim masjidi",
+   "en": "Bibi-Khanym Mosque",
+   "ru": "Мечеть Биби-Ханым"
+  },
+  "summary": {
+   "uz": "Bibixonim — Amir Temur davrida bunyod etilgan yirik jome masjidi. UNESCO uni Samarqandning asosiy tarixiy yodgorliklari qatorida sanaydi.",
+   "en": "Bibi-Khanym is a large congregational mosque built in the time of Amir Temur. UNESCO lists it among Samarkand’s principal historic monuments.",
+   "ru": "Биби-Ханым — большая соборная мечеть, построенная при Амире Темуре. ЮНЕСКО называет её в числе главных исторических памятников Самарканда."
+  },
+  "dates": {
+   "uz": "1399–1404-yillar.",
+   "en": "1399–1404.",
+   "ru": "1399–1404 годы."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_samarkand",
+    "title": "UNESCO — Samarkand: Crossroad of Cultures",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/603/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "bibikhanym",
+    "title": "Bibi-Khanym Mosque",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/bibi-khanym/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "samarkand-ulughbeg-observatory",
+  "slug": "ulugh-beg-observatory",
+  "region": "samarkand",
+  "category": "archaeological-site",
+  "name": {
+   "uz": "Mirzo Ulug‘bek rasadxonasi",
+   "en": "Ulugh Beg Observatory",
+   "ru": "Обсерватория Улугбека"
+  },
+  "summary": {
+   "uz": "Rasadxona XV asr Samarqand ilmiy muhitining muhim yodgorligi bo‘lib, Ulug‘bek va uning ilmiy maktabi bilan bog‘liq.",
+   "en": "The observatory is an important monument of scholarship in 15th-century Samarkand, associated with Ulugh Beg and his school.",
+   "ru": "Обсерватория — важный памятник научной жизни Самарканда XV века, связанный с Улугбеком и его школой."
+  },
+  "dates": {
+   "uz": "1428–1429-yillarda qurilgan deb ko‘rsatiladi.",
+   "en": "Recorded as built in 1428–1429.",
+   "ru": "Считается построенной в 1428–1429 годах."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_samarkand",
+    "title": "UNESCO — Samarkand: Crossroad of Cultures",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/603/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "ulugbek_observatory",
+    "title": "Ulugh Beg Observatory",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/ulugbek-observatory/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "bukhara-historic-centre",
+  "slug": "historic-centre-bukhara",
+  "region": "bukhara",
+  "category": "historic-city",
+  "name": {
+   "uz": "Buxoro tarixiy markazi",
+   "en": "Historic Centre of Bukhara",
+   "ru": "Исторический центр Бухары"
+  },
+  "summary": {
+   "uz": "UNESCO Buxoroni Ipak yo‘li bo‘yidagi o‘rta asr shahar tuzilmasi yaxshi saqlangan markaz sifatida ta’riflaydi. 1993-yil — ro‘yxatga kiritilgan yil, shahar asos solingan sana emas.",
+   "en": "UNESCO describes Bukhara as a Silk Road city whose medieval urban fabric is well preserved. 1993 is the year of inscription, not of the city’s foundation.",
+   "ru": "ЮНЕСКО описывает Бухару как город на Шёлковом пути с хорошо сохранившейся средневековой структурой. 1993 год — дата включения в список, а не основания города."
+  },
+  "dates": {
+   "uz": "2000 yildan ortiq tarix; ayniqsa X–XVII asrlar shahar tuzilmasi ajralib turadi.",
+   "en": "More than 2,000 years of history; the 10th–17th-century urban fabric stands out.",
+   "ru": "Более 2000 лет истории; особенно выделяется городская структура X–XVII веков."
+  },
+  "dateConfidence": "well-established",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_bukhara",
+    "title": "UNESCO — Historic Centre of Bukhara",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/602/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "bukhara-samanid-mausoleum",
+  "slug": "samanid-mausoleum",
+  "region": "bukhara",
+  "category": "mausoleum",
+  "name": {
+   "uz": "Ismoil Somoniy maqbarasi",
+   "en": "Samanid Mausoleum",
+   "ru": "Мавзолей Саманидов"
+  },
+  "summary": {
+   "uz": "Ismoil Somoniy maqbarasi — Buxorodagi X asr musulmon me’morchiligining muhim yodgorligi. UNESCO uni tarixiy markazdagi alohida e’tiborga loyiq obida sifatida qayd etadi.",
+   "en": "The mausoleum of Ismail Samani is an important example of 10th-century Muslim architecture in Bukhara. UNESCO singles it out among the monuments of the historic centre.",
+   "ru": "Мавзолей Исмаила Самани — важный памятник мусульманской архитектуры X века в Бухаре. ЮНЕСКО особо выделяет его среди памятников исторического центра."
+  },
+  "dates": {
+   "uz": "X asr; rasmiy turizm manbasida 892–907-yillar.",
+   "en": "10th century; an official tourism source gives 892–907.",
+   "ru": "X век; официальный туристический источник указывает 892–907 годы."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_bukhara",
+    "title": "UNESCO — Historic Centre of Bukhara",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/602/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "samani",
+    "title": "10 amazing facts about the Samanid Mausoleum",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/10-amazing-facts-about-samanid-mausoleum/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "bukhara-kalyan-minaret",
+  "slug": "kalyan-minaret",
+  "region": "bukhara",
+  "category": "minaret",
+  "name": {
+   "uz": "Kalon minorasi",
+   "en": "Kalyan Minaret",
+   "ru": "Минарет Калян"
+  },
+  "summary": {
+   "uz": "Kalon minorasi Poi Kalon ansamblining tarixiy qismidir. Atrofidagi masjid va madrasa binolari keyinroq shakllangan.",
+   "en": "The Kalyan Minaret is a historic part of the Po-i-Kalyan ensemble. The surrounding mosque and madrasah took shape later.",
+   "ru": "Минарет Калян — историческая часть ансамбля Пои-Калян. Окружающие мечеть и медресе сформировались позднее."
+  },
+  "dates": {
+   "uz": "1127-yil.",
+   "en": "1127.",
+   "ru": "1127 год."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_bukhara",
+    "title": "UNESCO — Historic Centre of Bukhara",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/602/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "kalyan",
+    "title": "Minaret Minorai Kalon in Bukhara",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/minaret-minorai-kalon-v-buhare/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "khiva-itchan-kala",
+  "slug": "itchan-kala",
+  "region": "khorezm",
+  "category": "historic-city",
+  "name": {
+   "uz": "Ichan qal’a",
+   "en": "Itchan Kala",
+   "ru": "Ичан-Кала"
+  },
+  "summary": {
+   "uz": "Ichan qal’a — Xiva vohasining ichki mudofaa shahri. UNESCO uni Markaziy Osiyo islom me’morchiligining yaxlit va yaxshi saqlangan namunasi deb ta’riflaydi; karvonlar cho‘lni kesib o‘tishdan oldin shu yerda to‘xtagan.",
+   "en": "Itchan Kala is the walled inner town of the Khiva oasis. UNESCO describes it as a coherent, well-preserved example of Central Asian Islamic architecture; caravans rested here before crossing the desert.",
+   "ru": "Ичан-Кала — внутренний укреплённый город Хивинского оазиса. ЮНЕСКО описывает его как цельный и хорошо сохранившийся образец исламской архитектуры Центральной Азии; здесь отдыхали караваны перед переходом через пустыню."
+  },
+  "dates": {
+   "uz": "Ikki ming yildan ortiq tarix; ansambl turli asrlardagi binolarni o‘z ichiga oladi.",
+   "en": "More than two millennia of history; the ensemble includes buildings of different centuries.",
+   "ru": "Более двух тысяч лет истории; ансамбль включает постройки разных веков."
+  },
+  "dateConfidence": "well-established",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_itchan",
+    "title": "UNESCO — Itchan Kala",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/543/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "khiva-kalta-minor",
+  "slug": "kalta-minor",
+  "region": "khorezm",
+  "category": "minaret",
+  "name": {
+   "uz": "Kalta Minor",
+   "en": "Kalta Minor",
+   "ru": "Кальта-Минор"
+  },
+  "summary": {
+   "uz": "Kalta Minor — Xivadagi tugallanmay qolgan minora. Qurilish nega to‘xtagani haqidagi mashhur hikoyalar rivoyat bo‘lib, tarixiy fakt sifatida tasdiqlanmagan.",
+   "en": "Kalta Minor is Khiva’s unfinished minaret. Popular accounts of why work stopped are legends, not confirmed historical fact.",
+   "ru": "Кальта-Минор — недостроенный минарет Хивы. Популярные рассказы о причинах остановки строительства — легенды, не подтверждённые как исторический факт."
+  },
+  "dates": {
+   "uz": "Qurilishi 1852-yilda boshlangan, 1855-yilda to‘xtagan.",
+   "en": "Construction began in 1852 and stopped in 1855.",
+   "ru": "Строительство начато в 1852 и остановлено в 1855 году."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_itchan",
+    "title": "UNESCO — Itchan Kala",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/543/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "kalta_minor",
+    "title": "Kalta Minor in Khiva",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/kalta-minor-khiva/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "karakalpakstan-toprak-kala",
+  "slug": "toprak-kala",
+  "region": "karakalpakstan",
+  "category": "ancient-settlement",
+  "name": {
+   "uz": "Tuproqqal’a",
+   "en": "Toprak-Kala",
+   "ru": "Топрак-Кала"
+  },
+  "summary": {
+   "uz": "Tuproqqal’a qadimgi Xorazmning mustahkamlangan shahri va saroy majmuasi bilan tanilgan.",
+   "en": "Toprak-Kala is known as a fortified town and palace complex of ancient Khorezm.",
+   "ru": "Топрак-Кала известна как укреплённый город и дворцовый комплекс древнего Хорезма."
+  },
+  "dates": {
+   "uz": "Manzilgoh milodiy I–VI asrlar; saroyning muhim davri II–III asrlar.",
+   "en": "Settlement 1st–6th centuries CE; main palace period 2nd–3rd centuries.",
+   "ru": "Поселение I–VI вв. н. э.; основной период дворца — II–III вв."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "tentative-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_tent_desert_castles",
+    "title": "UNESCO Tentative List — Desert Castles of Ancient Khorezm",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/tentativelists/5311/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "wh_tent_ancient_aral",
+    "title": "UNESCO Tentative List — Ancient towns and fortresses of the Aral Sea region",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/tentativelists/6903/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "toprak_regional",
+    "title": "Toprak-kala",
+    "publisherOrAuthor": "Karakalpakstan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://karakalpakstan.travel/archeological-monuments/toprak-kala/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "karakalpakstan-ayaz-kala",
+  "slug": "ayaz-kala",
+  "region": "karakalpakstan",
+  "category": "fortress",
+  "name": {
+   "uz": "Ayozqal’a majmuasi",
+   "en": "Ayaz-Kala complex",
+   "ru": "Комплекс Аяз-Кала"
+  },
+  "summary": {
+   "uz": "Ayozqal’a — bir nechta qal’adan iborat arxeologik guruh. Qal’alar turli davrlarga mansub.",
+   "en": "Ayaz-Kala is an archaeological group of several fortresses belonging to different periods.",
+   "ru": "Аяз-Кала — археологическая группа из нескольких крепостей разных периодов."
+  },
+  "dates": {
+   "uz": "Ayozqal’a-1: miloddan avvalgi IV–III asrlar (UNESCO dastlabki ro‘yxati hujjati).",
+   "en": "Ayaz-Kala 1: 4th–3rd centuries BCE (UNESCO Tentative List dossier).",
+   "ru": "Аяз-Кала-1: IV–III вв. до н. э. (досье предварительного списка ЮНЕСКО)."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "tentative-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_tent_ancient_aral",
+    "title": "UNESCO Tentative List — Ancient towns and fortresses of the Aral Sea region",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/tentativelists/6903/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "wh_tent_desert_castles",
+    "title": "UNESCO Tentative List — Desert Castles of Ancient Khorezm",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/tentativelists/5311/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "ayaz_regional",
+    "title": "Ayaz-kala",
+    "publisherOrAuthor": "Karakalpakstan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://karakalpakstan.travel/archeological-monuments/ayaz-kala/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "karakalpakstan-chilpik",
+  "slug": "chilpik",
+  "region": "karakalpakstan",
+  "category": "religious-site",
+  "name": {
+   "uz": "Chilpiq / Chilpik sukut minorasi",
+   "en": "Chilpik",
+   "ru": "Чилпык"
+  },
+  "summary": {
+   "uz": "Chilpiq — doira shaklidagi qadimiy inshoot. UNESCO dastlabki ro‘yxati hujjati uni zardushtiylik daxmasi bo‘lishi mumkin deb talqin qiladi; bu ilmiy talqin, yakuniy xulosa emas.",
+   "en": "Chilpik is an ancient circular structure. The UNESCO Tentative List dossier interprets it as a possible Zoroastrian dakhma — a scholarly interpretation, not a settled conclusion.",
+   "ru": "Чилпык — древнее круглое сооружение. Досье предварительного списка ЮНЕСКО трактует его как возможную зороастрийскую дахму — это научная интерпретация, а не окончательный вывод."
+  },
+  "dates": {
+   "uz": "I–IV va IX–XI asrlar bosqichlari.",
+   "en": "Phases in the 1st–4th and 9th–11th centuries.",
+   "ru": "Этапы I–IV и IX–XI веков."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "tentative-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_tent_chilpik",
+    "title": "UNESCO Tentative List — Chilpik the Tower of Silence",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/tentativelists/6902/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "chilpik_article",
+    "title": "Zoroastrian Monuments of the Southern Aral Region",
+    "publisherOrAuthor": "Zien Journals",
+    "sourceClass": "C-secondary",
+    "url": "https://zienjournals.com/index.php/zjssh/article/view/2816",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "karakalpakstan-mizdakhan",
+  "slug": "mizdakhan",
+  "region": "karakalpakstan",
+  "category": "necropolis",
+  "name": {
+   "uz": "Mizdaxkon tarixiy-arxeologik majmuasi",
+   "en": "Mizdakhan",
+   "ru": "Миздахкан"
+  },
+  "summary": {
+   "uz": "Mizdaxkon — ko‘p davrli manzilgoh va qabriston hududi. Undagi qabrlar, maqbaralar va arxeologik qatlamlar turli davrlarga tegishli.",
+   "en": "Mizdakhan is a multi-period settlement and necropolis whose graves, mausoleums and archaeological layers belong to different eras.",
+   "ru": "Миздахкан — многослойное поселение и некрополь; его захоронения, мавзолеи и культурные слои относятся к разным эпохам."
+  },
+  "dates": {
+   "uz": "Miloddan avvalgi IV–III asrlar; Kushon davri I–IV asrlar; keyingi bosqich IX–XI asrlar.",
+   "en": "4th–3rd centuries BCE; Kushan layers 1st–4th centuries; later phase 9th–11th centuries.",
+   "ru": "IV–III вв. до н. э.; кушанские слои I–IV вв.; поздний этап IX–XI вв."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "not-verified",
+  "inDanger": false,
+  "singleSource": true,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "mizdakhan_regional",
+    "title": "Mizdakhan",
+    "publisherOrAuthor": "Karakalpakstan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://karakalpakstan.travel/archeological-monuments/mizdahkan/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "mizdakhan_uztravel",
+    "title": "Ancient necropolis of Mizdakhan",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/ancient-necropolis-of-mizdakhan/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "karakalpakstan-akshakhan-kala",
+  "slug": "akshakhan-kala",
+  "region": "karakalpakstan",
+  "category": "archaeological-site",
+  "name": {
+   "uz": "Aqshaxon qal’a / Akshakhan-Kala",
+   "en": "Akshakhan-Kala",
+   "ru": "Акшахан-Кала"
+  },
+  "summary": {
+   "uz": "Akshaxon qal’a — qadimgi Xorazmdagi yirik arxeologik yodgorliklardan biri. Qazishmalarda hukmdorlar portret galereyasi va diniy tasvirli devoriy rasmlar topilgan; ularning talqini tadqiqotchilarning ilmiy fikridir.",
+   "en": "Akshakhan-Kala is one of the major archaeological sites of ancient Khorezm. Excavations found wall paintings including a portrait gallery of rulers and religious imagery; their interpretation is scholarly opinion.",
+   "ru": "Акшахан-Кала — один из крупных археологических памятников древнего Хорезма. Раскопки выявили настенные росписи, включая портретную галерею правителей и религиозные образы; их трактовка — научное мнение."
+  },
+  "dates": {
+   "uz": "Taxminan miloddan avvalgi III asr oxiridan milodiy II asr oxirigacha; rasmlar miloddan avvalgi II–I asrlar.",
+   "en": "About the late 3rd century BCE to the late 2nd century CE; paintings 2nd–1st centuries BCE.",
+   "ru": "Примерно с конца III в. до н. э. до конца II в. н. э.; росписи — II–I вв. до н. э."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "tentative-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_tent_ancient_aral",
+    "title": "UNESCO Tentative List — Ancient towns and fortresses of the Aral Sea region",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/tentativelists/6903/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "akchakhan_nyu",
+    "title": "The Akchakhan-kala Wall Paintings: Kingship and Religion in Ancient Khorezm",
+    "publisherOrAuthor": "NYU Institute for the Study of the Ancient World / Alison Betts",
+    "sourceClass": "C-secondary",
+    "url": "https://isaw.nyu.edu/events/archive/2014/akchakhan-kala-wall-paintings",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "akchakhan_topoi",
+    "title": "Complex Connections: Figurative Art from Akchakhan-Kala and the Problematic Question of Relations between Khorezm and Parthia",
+    "publisherOrAuthor": "Topoi / Persée",
+    "sourceClass": "A2-peer-reviewed",
+    "url": "https://www.persee.fr/doc/topoi_1161-9473_2011_num_17_1_2406",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "shakhrisabz-historic-centre",
+  "slug": "historic-centre-shakhrisabz",
+  "region": "kashkadarya",
+  "category": "historic-city",
+  "name": {
+   "uz": "Shahrisabz tarixiy markazi",
+   "en": "Historic Centre of Shakhrisabz",
+   "ru": "Исторический центр Шахрисабза"
+  },
+  "summary": {
+   "uz": "UNESCO Shahrisabz tarixiy markazini Amir Temur va Temuriylar davridagi XIV–XV asrlar yuksalishi bilan bog‘laydi.",
+   "en": "UNESCO links the historic centre of Shakhrisabz to its flowering under Amir Temur and the Timurids in the 14th–15th centuries.",
+   "ru": "ЮНЕСКО связывает исторический центр Шахрисабза с его расцветом при Амире Темуре и Темуридах в XIV–XV веках."
+  },
+  "dates": {
+   "uz": "Ikki ming yildan ortiq tarix; Temuriylar davri XIV–XV asrlar.",
+   "en": "More than two millennia of history; Timurid flowering in the 14th–15th centuries.",
+   "ru": "Более двух тысяч лет истории; расцвет при Темуридах — XIV–XV века."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": true,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_shahrisabz",
+    "title": "UNESCO — Historic Centre of Shakhrisyabz",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/885/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "wh_shahrisabz_danger",
+    "title": "UNESCO 2026 decision: retain Shakhrisyabz on the List of World Heritage in Danger",
+    "publisherOrAuthor": "UNESCO World Heritage Committee",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/decisions/9017",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "shakhrisabz-ak-saray",
+  "slug": "ak-saray-palace",
+  "region": "kashkadarya",
+  "category": "palace",
+  "name": {
+   "uz": "Oqsaroy saroyi xarobalari",
+   "en": "Ak-Saray Palace remains",
+   "ru": "Руины дворца Ак-Сарай"
+  },
+  "summary": {
+   "uz": "Oqsaroy — Amir Temur davrida qurilgan saroy majmuasi; bugungi kunda ulkan kirish peshtoqining qismlari saqlangan.",
+   "en": "Ak-Saray was a palace complex built under Amir Temur; today parts of its monumental entrance portal survive.",
+   "ru": "Ак-Сарай — дворцовый комплекс, построенный при Амире Темуре; до наших дней сохранились части его огромного входного портала."
+  },
+  "dates": {
+   "uz": "Qurilish 1380-yilda boshlangan va taxminan 24 yil davom etgan (rasmiy turizm manbasi).",
+   "en": "Construction began in 1380 and lasted about 24 years (official tourism source).",
+   "ru": "Строительство начато в 1380 году и длилось около 24 лет (официальный туристический источник)."
+  },
+  "dateConfidence": "approximate",
+  "unesco": "world-heritage-list",
+  "inDanger": true,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_shahrisabz",
+    "title": "UNESCO — Historic Centre of Shakhrisyabz",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/885/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "aksaray",
+    "title": "The Ak-Saray Palace in Shakhrisabz",
+    "publisherOrAuthor": "Uzbekistan Travel",
+    "sourceClass": "B2-official-tourism",
+    "url": "https://uzbekistan.travel/en/o/ak-saray/",
+    "accessedAt": "2026-12-29"
+   },
+   {
+    "id": "wh_shahrisabz_danger",
+    "title": "UNESCO 2026 decision: retain Shakhrisyabz on the List of World Heritage in Danger",
+    "publisherOrAuthor": "UNESCO World Heritage Committee",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/decisions/9017",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ },
+ {
+  "id": "silk-roads-zarafshan-karakum",
+  "slug": "zarafshan-karakum-corridor",
+  "region": "transnational",
+  "category": "cultural-landscape",
+  "name": {
+   "uz": "Zarafshon–Qoraqum Ipak yo‘li yo‘lagi",
+   "en": "Zarafshan–Karakum Silk Roads Corridor",
+   "ru": "Зарафшан-Каракумский коридор Шёлкового пути"
+  },
+  "summary": {
+   "uz": "Zarafshon–Qoraqum yo‘lagi bir nechta mamlakatdagi 34 tarkibiy qismdan iborat transmilliy meros obyekti. U Ipak yo‘li yo‘nalishlaridan faqat biridir.",
+   "en": "The Zarafshan–Karakum Corridor is a transnational heritage property of 34 component parts in several countries. It is only one of the Silk Roads routes.",
+   "ru": "Зарафшан-Каракумский коридор — транснациональный объект наследия из 34 составных частей в нескольких странах. Это лишь один из маршрутов Шёлкового пути."
+  },
+  "dates": {
+   "uz": "Savdo va almashinuv davri: miloddan avvalgi II asr — milodiy XVI asr; UNESCO ro‘yxatiga 2023-yilda kiritilgan.",
+   "en": "Era of trade and exchange: 2nd century BCE – 16th century CE; inscribed by UNESCO in 2023.",
+   "ru": "Период торговли и обмена: II в. до н. э. — XVI в. н. э.; в списке ЮНЕСКО с 2023 года."
+  },
+  "dateConfidence": "well-established",
+  "unesco": "world-heritage-list",
+  "inDanger": false,
+  "singleSource": false,
+  "lastVerifiedAt": "2026-12-29",
+  "sources": [
+   {
+    "id": "wh_corridor",
+    "title": "UNESCO — Silk Roads: Zarafshan-Karakum Corridor",
+    "publisherOrAuthor": "UNESCO World Heritage Centre",
+    "sourceClass": "B1-authoritative-heritage",
+    "url": "https://whc.unesco.org/en/list/1675/",
+    "accessedAt": "2026-12-29"
+   }
+  ]
+ }
+]
